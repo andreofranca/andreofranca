@@ -36,6 +36,9 @@ Formação: Graduação em Tecnologia da Informação (UNIABEU, 2005). Inglês c
 | [oracle-plsql-toolkit](https://github.com/andreofranca/oracle-plsql-toolkit) | Scripts PL/SQL comentados: lote, exceções, tuning, idempotência, jobs, locks |
 | [java-quarkus-oracle-api](https://github.com/andreofranca/java-quarkus-oracle-api) | API REST em Quarkus + Oracle: Resource, Service, Repository |
 | [oracle-forms-legacy](https://github.com/andreofranca/oracle-forms-legacy) | Guia e padrões de modernização de legado Forms & Reports |
+| [oracle-apex-financeiro](https://github.com/andreofranca/oracle-apex-financeiro) | Financeiro APEX + PL/SQL: regra em package, fluxo de caixa, inadimplência |
+| [legado-para-api](https://github.com/andreofranca/legado-para-api) | Estudo de caso: regra do Forms extraída para PL/SQL e exposta em API Quarkus com testes |
+| [oracle-dba-monitor](https://github.com/andreofranca/oracle-dba-monitor) | Monitoramento DBA: sessões, tablespaces, jobs, RMAN e relatório HTML |
 | [quentinhas-pro](https://github.com/andreofranca/quentinhas-pro) · [prj_lanchonete](https://github.com/andreofranca/prj_lanchonete) | ERP para lanchonetes/delivery em Flutter + Supabase/PostgreSQL (projeto pessoal) |
 | [obra-facil](https://github.com/andreofranca/obra-facil) | Marketplace de construção e reformas em Next.js/TypeScript (projeto pessoal) |
 
